@@ -25,11 +25,10 @@ Each data file has comments at the top explaining every field.
 
 ```yaml
 - date: "2027"
-  label: Award
-  title: Best Paper Award at XYZ 2027
-  url: https://example.com        # optional
-  text: One sentence about it.
+  text: "[NewPaper](https://example.com) accepted to CVPR 2027."
 ```
+
+Keep it to one short line. The `[name](link)` part is optional. Keep the quotes around the text.
 
 **Add a publication.**
 
@@ -51,7 +50,12 @@ Each data file has comments at the top explaining every field.
     - { label: Code, url: "https://github.com/..." }
 ```
 
-Your name is made bold automatically, and the "N papers" counter updates on its own.
+Several things update on their own:
+
+- Your name is made bold in author lists.
+- The "N papers" counter updates.
+- A paper with a `badge` (Oral, Highlight, …) gets the blue featured highlight.
+- Link buttons get a matching icon from their label: Paper, arXiv, PDF, Code, GitHub, Project, Website, Demo, Video, Talk, Slides, Poster, Dataset or Scholar. Any other label gets an arrow icon (see `_includes/link-icon.html`).
 
 **Add a reviewing venue.** Add a line to `_data/service.yml`:
 
@@ -91,7 +95,8 @@ Then open <http://localhost:4000>.
 ```
 _config.yml          Jekyll settings
 _data/               ← all site content
-_includes/icon.html  icons for the research cards
+_includes/icon.html       icons for the research cards
+_includes/link-icon.html  icons for buttons and links
 index.html           page template
 assets/              styles.css, main.js, fonts, images
 mvpocc/              MVPOcc project page (separate, static)

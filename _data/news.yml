@@ -1,27 +1,21 @@
 # ---------------------------------------------------------------------------
-# News & updates. Newest first: add new items at the TOP of the list.
+# News & updates: one short line each. Newest first, so add new items at the TOP.
 #
-#   date:  text shown on the left (e.g. 2026, or Dec 2026)
-#   label: small tag next to the date (Publication, Talk, Award, ...)
-#   title: headline
-#   url:   optional link for the headline (delete the line for no link)
-#   text:  one-sentence description
+#   date: shown on the left (e.g. 2026, or Dec 2026)
+#   text: one short sentence. Add links with Markdown: [DGSfM](https://dgsfm.github.io/)
 # ---------------------------------------------------------------------------
 
-- date: "2026"
-  label: Publication
-  title: DGSfM at ACCV 2026
-  url: https://dgsfm.github.io/
-  text: DGSfM is an oral presentation at ACCV 2026.
+- date: "Dec 2026"
+  text: "[DGSfM](https://dgsfm.github.io/) got the ''Best Paper Award'' at ACCV 2026."
 
-- date: "2026"
-  label: Publication
-  title: Depth2Pose at NeurIPS 2026
-  url: https://kocurvik.github.io/depth2pose/
-  text: Our pose-based benchmark for monocular depth estimation appears in the NeurIPS 2026 ED Track.
+- date: "Nov 2026"
+  text: "[Keystone](https://keystone-refine.github.io/) released in arxiv."
 
-- date: "2026"
-  label: Publication
-  title: PLOT at ECCV 2026
-  url: https://plot-eccv.github.io/
-  text: Pseudo-labeling via object tracking for monocular 3D object detection.
+- date: "Sept 2026"
+  text: "[Depth2Pose](https://kocurvik.github.io/depth2pose/) accepted to the NeurIPS 2026 ED Track."
+
+- date: "Sept 2026"
+  text: "[DGSfM](https://dgsfm.github.io/) accepted as an oral presentation at ACCV 2026."
+
+- date: "Jun 2026"
+  text: "[PLOT](https://plot-eccv.github.io/) accepted to ECCV 2026."

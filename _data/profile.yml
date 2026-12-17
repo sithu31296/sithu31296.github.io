@@ -15,6 +15,7 @@ seo_description: >-
 job_title: PhD student · Computer vision
 
 photo: assets/images/profile.png             # put new images in assets/images/
+hero_background: assets/images/hero-pointcloud.webp   # artwork behind the photo (delete line to hide)
 
 email: sithu31296@gmail.com
 contact_text: For questions about my work or research conversations, feel free to get in touch.
