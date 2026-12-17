@@ -2,6 +2,9 @@
 url: https://sithu31296.github.io
 markdown: kramdown
 
+# Number of news items shown before the "Show older updates" button.
+news_shown: 5
+
 # Files that should not be published on the website.
 exclude:
   - README.md

@@ -1,5 +1,7 @@
 # ---------------------------------------------------------------------------
 # News & updates: one short line each. Newest first, so add new items at the TOP.
+# The newest 5 are shown; older ones fold behind a "Show older updates" button
+# (change the number with news_shown in _config.yml).
 #
 #   date: shown on the left (e.g. 2026, or Dec 2026)
 #   text: one short sentence. Add links with Markdown: [DGSfM](https://dgsfm.github.io/)

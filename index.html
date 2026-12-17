@@ -82,11 +82,23 @@
     <section id="news" class="section news-section" aria-labelledby="news-title">
       <div class="container">
         <div class="section-heading"><h2 id="news-title">News &amp; updates</h2></div>
+        {%- assign news_shown = site.news_shown | default: 5 %}
         <div class="news-list">
-          {%- for item in site.data.news %}
+          {%- for item in site.data.news limit: news_shown %}
           <p class="news-row reveal"><time class="news-date">{{ item.date }}</time><span class="news-copy">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></p>
           {%- endfor %}
         </div>
+        {%- assign news_hidden = site.data.news.size | minus: news_shown %}
+        {%- if news_hidden > 0 %}
+        <details class="news-more">
+          <summary class="button button-small button-secondary"><span class="when-closed">Show {{ news_hidden }} older update{% if news_hidden > 1 %}s{% endif %}</span><span class="when-open">Hide older updates</span><svg class="icon chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="news-list">
+            {%- for item in site.data.news offset: news_shown %}
+            <p class="news-row"><time class="news-date">{{ item.date }}</time><span class="news-copy">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></p>
+            {%- endfor %}
+          </div>
+        </details>
+        {%- endif %}
       </div>
     </section>
     {%- endif %}
@@ -119,7 +131,7 @@
         <p class="publication-note">* denotes equal contribution.</p>
         <div class="publications-grid">
           {%- for pub in site.data.publications %}
-          <article class="publication-card reveal{% if pub.badge %} featured{% endif %}" id="{{ pub.title | split: ':' | first | slugify }}">
+          <article class="publication-card reveal{% if pub.badge or pub.award %} featured{% endif %}" id="{{ pub.title | split: ':' | first | slugify }}">
             <div class="paper-image">
               <div class="paper-meta"><span>{{ pub.venue }}</span>{% if pub.badge %}<span class="paper-badge">{{ pub.badge }}</span>{% endif %}</div>
               {%- if pub.image %}
@@ -127,6 +139,7 @@
               {%- endif %}
             </div>
             <div class="paper-content">
+              {%- if pub.award %}<p class="paper-award">{% include link-icon.html label="award" %}{{ pub.award }}</p>{% endif %}
               <h3>{{ pub.title }}</h3>
               <p class="paper-authors">{{ pub.authors | replace: me, me_bold }}</p>
               {%- if pub.description %}<p class="paper-description">{{ pub.description }}</p>{% endif %}
@@ -182,14 +195,14 @@
     <!-- ===== Contact (edit in _data/profile.yml) ===== -->
     <section id="contact" class="section contact-section" aria-labelledby="contact-title">
       <div class="container">
-        <div class="contact-grid"><h2 id="contact-title">Get in touch</h2></div>
-        <div class="contact-bottom">
-          <div>
+        <div class="contact-inner">
+          <div class="contact-copy">
+            <h2 id="contact-title">Get in touch</h2>
             <p>{{ p.contact_text }}</p>
-            <a class="button email-button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to={{ p.email | url_encode }}" target="_blank" rel="noopener noreferrer" aria-label="Compose an email to {{ p.email }} in Gmail (opens in a new tab)">{% include link-icon.html label="email" %}<span>{{ p.email }}</span></a>
           </div>
-          <div class="contact-links">
-            {%- for l in p.links %}<a class="button button-small button-secondary" href="{{ l.url }}">{% include link-icon.html label=l.label %}{{ l.label }}</a>{% endfor %}
+          <div class="contact-actions">
+            <a class="button email-button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to={{ p.email | url_encode }}" target="_blank" rel="noopener noreferrer" aria-label="Compose an email to {{ p.email }} in Gmail (opens in a new tab)">{% include link-icon.html label="email" %}<span>{{ p.email }}</span></a>
+            {%- for l in p.links %}<a class="button button-secondary" href="{{ l.url }}">{% include link-icon.html label=l.label %}{{ l.label }}</a>{% endfor %}
           </div>
         </div>
       </div>

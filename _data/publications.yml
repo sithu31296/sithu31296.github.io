@@ -5,6 +5,7 @@
 #   venue:   e.g. "CVPR 2027" (shown in blue above the image)
 #   year:    publication year
 #   badge:   optional, e.g. Oral / Highlight / Spotlight (delete for none)
+#   award:   optional, e.g. Best Paper Award (gold label above the title)
 #   image:   file in assets/images/ (png, jpg or gif)
 #   image_alt: short description of the image
 #   authors: write names as usual; your name (from profile.yml) is made bold
@@ -21,7 +22,7 @@
   image: assets/images/keystone.gif
   image_alt: Keystone scene reconstruction demonstration
   authors: Sithu Aung, Viktor Kocur, Yaqing Ding, Torsten Sattler, Zuzana Kukelova
-  description: Take cameras from any method. Refine them with feature matches. Feed-forward, classical and hybrid starts end up in nearly the same place.
+  description: Take cameras from any method. Refine them using feature matches by alternating triangulation and BA with track handling. Feed-forward, classical and hybrid starts end up in nearly the same place.
   tags: [3D Vision, Structure-from-Motion]
   links:
     - { label: Paper, url: "https://arxiv.org/abs/2611.39121" }
@@ -33,6 +34,7 @@
   venue: ACCV 2026
   year: 2026
   badge: Oral
+  award: Best Paper Award
   image: assets/images/dgsfm.gif
   image_alt: DGSfM scene reconstruction demonstration
   authors: Sithu Aung, Viktor Kocur, Yaqing Ding, Torsten Sattler, Zuzana Kukelova
