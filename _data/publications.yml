@@ -15,6 +15,19 @@
 #
 # The "N papers" counter updates automatically.
 # ---------------------------------------------------------------------------
+- title: "Keystone: Proper Refinement Matters More Than Accurate SfM Initialization"
+  venue: ArXiv 2026
+  year: 2026
+  image: assets/images/keystone.gif
+  image_alt: Keystone scene reconstruction demonstration
+  authors: Sithu Aung, Viktor Kocur, Yaqing Ding, Torsten Sattler, Zuzana Kukelova
+  description: Take cameras from any method. Refine them with feature matches. Feed-forward, classical and hybrid starts end up in nearly the same place.
+  tags: [3D Vision, Structure-from-Motion]
+  links:
+    - { label: Paper, url: "https://arxiv.org/abs/2611.39121" }
+    - { label: Code, url: "https://github.com/sithu31296/keystone" }
+    - { label: Project, url: "https://keystone-refine.github.io/" }
+
 
 - title: "DGSfM: Depth-Guided Scale-Aware Global Structure-from-Motion"
   venue: ACCV 2026
