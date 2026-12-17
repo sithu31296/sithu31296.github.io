@@ -1,0 +1,98 @@
+# sithu31296.github.io
+
+Personal academic website, live at <https://sithu31296.github.io/>.
+
+GitHub Pages builds the page automatically with Jekyll. **All content is in the `_data/` folder.** You edit a YAML file, push, and the site updates in about a minute. No local build step is needed.
+
+## Where to edit what
+
+| To change…                                  | Edit                         |
+|---------------------------------------------|------------------------------|
+| Name, tagline, photo, email, contact links  | `_data/profile.yml`          |
+| News & updates                              | `_data/news.yml`             |
+| Research interest cards                     | `_data/research.yml`         |
+| Publications                                | `_data/publications.yml`     |
+| Academic background (PhD, M.S., …)          | `_data/background.yml`       |
+| Reviewing / service venues                  | `_data/service.yml`          |
+| Colours, fonts, spacing                     | `assets/styles.css` (variables at the top) |
+| Page structure (rarely needed)              | `index.html`                 |
+
+Each data file has comments at the top explaining every field.
+
+## Common tasks
+
+**Add a news item.** Add this at the top of `_data/news.yml`:
+
+```yaml
+- date: "2027"
+  label: Award
+  title: Best Paper Award at XYZ 2027
+  url: https://example.com        # optional
+  text: One sentence about it.
+```
+
+**Add a publication.**
+
+1. Put the teaser image or GIF in `assets/images/`.
+2. Add a block at the top of `_data/publications.yml`:
+
+```yaml
+- title: "NewPaper: A Great Title"
+  venue: CVPR 2027
+  year: 2027
+  badge: Highlight                # optional
+  image: assets/images/newpaper.gif
+  image_alt: Short description of the image
+  authors: Sithu Aung, Co Author, Another Author
+  description: One or two sentences.
+  tags: [3D Vision, Reconstruction]
+  links:
+    - { label: Paper, url: "https://arxiv.org/abs/..." }
+    - { label: Code, url: "https://github.com/..." }
+```
+
+Your name is made bold automatically, and the "N papers" counter updates on its own.
+
+**Add a reviewing venue.** Add a line to `_data/service.yml`:
+
+```yaml
+  - { venue: ICLR, year: 2027 }
+```
+
+## Publish
+
+```bash
+git add -A
+git commit -m "Update website"
+git push
+```
+
+After pushing, you can follow the build under the repository's **Actions** tab. If a build fails, it's almost always a YAML formatting mistake. Check the indentation, and put text that contains `:` inside quotes.
+
+## YAML tips
+
+- Indentation uses spaces, never tabs. Keep new entries aligned with the existing ones.
+- Put a value in quotes if it contains `:` or `#`, or starts with `*`, `[` or `{`.
+- In `background.yml`, Markdown links work: `[text](https://url)`.
+
+## Preview locally (optional)
+
+This needs Ruby installed:
+
+```bash
+gem install jekyll
+jekyll serve
+```
+
+Then open <http://localhost:4000>.
+
+## Layout
+
+```
+_config.yml          Jekyll settings
+_data/               ← all site content
+_includes/icon.html  icons for the research cards
+index.html           page template
+assets/              styles.css, main.js, fonts, images
+mvpocc/              MVPOcc project page (separate, static)
+```

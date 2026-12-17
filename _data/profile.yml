@@ -1,0 +1,31 @@
+# ---------------------------------------------------------------------------
+# Personal details, shown in the header, hero, contact section and metadata.
+# ---------------------------------------------------------------------------
+
+name: Sithu Aung
+position: PhD Student                       # small blue label above your name
+tagline: 3D vision, geometry & scene understanding
+description: I study 3D vision at Czech Technical University in Prague.
+
+# Used for search engines and link previews.
+seo_title: Sithu Aung — 3D Vision Researcher
+seo_description: >-
+  Sithu Aung is a PhD student at Czech Technical University in Prague,
+  researching 3D vision, scene reconstruction and understanding, and digital twins.
+job_title: PhD student · Computer vision
+
+photo: assets/images/profile.png             # put new images in assets/images/
+
+email: sithu31296@gmail.com
+contact_text: For questions about my work or research conversations, feel free to get in touch.
+
+# Buttons shown in the contact section (add or remove freely).
+links:
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=ifybhH8AAAAJ&hl=en
+  - label: GitHub
+    url: https://github.com/sithu31296
+
+scholar_url: https://scholar.google.com/citations?user=ifybhH8AAAAJ&hl=en
+
+footer_text: Computer vision research

@@ -1,0 +1,25 @@
+# ---------------------------------------------------------------------------
+# Academic background (cards, two per row). Most recent first.
+#
+#   status: small label above the title (Current, Previously, ...)
+#   text:   Markdown is allowed, e.g. [link text](https://example.com)
+# ---------------------------------------------------------------------------
+
+- status: Current
+  title: PhD student
+  institution: Czech Technical University in Prague
+  text: >-
+    I am a PhD student in the [Visual Recognition Group](https://vrg.fel.cvut.cz/)
+    at [Czech Technical University in Prague](https://fel.cvut.cz/en), supervised by
+    [Zuzana Kúkelová](https://cmp.felk.cvut.cz/~kukelova/index.html) and co-supervised by
+    [Torsten Sattler](https://tsattler.github.io/).
+
+- status: Previously
+  title: M.S. & research internship
+  institution: KIST / UST, Korea
+  text: >-
+    Previously, I completed my M.S. and worked as an intern researcher in the
+    [Visual Intelligence Group](https://vig.kist.re.kr/) at the
+    [Korea Institute of Science and Technology](https://www.kist.re.kr/eng/index.do) /
+    [University of Science and Technology, Korea](https://ust.ac.kr/eng/index.do), under
+    [Junghyun Cho](https://junghyuncho.notion.site/Junghyun-Cho-36f85eff362148dab9e23e6628fe3551).

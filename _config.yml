@@ -1,0 +1,13 @@
+# Jekyll settings used by GitHub Pages. Content lives in _data/*.yml.
+url: https://sithu31296.github.io
+markdown: kramdown
+
+# Files that should not be published on the website.
+exclude:
+  - README.md
+  - mvpocc/README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - "Claude outputs"

@@ -1,0 +1,12 @@
+{%- comment -%}
+  Small line icons for the research cards. Usage: {% include icon.html name="cube" %}
+  To add a new icon, add another `when` block with an SVG drawn on an 80x80 grid.
+{%- endcomment -%}
+{%- case include.name -%}
+{%- when "cube" -%}
+<svg viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="m40 8 28 16v32L40 72 12 56V24L40 8Zm0 32L12 24m28 16 28-16M40 40v32"/></svg>
+{%- when "buildings" -%}
+<svg viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M8 60h64M16 60V28h20v32m8 0V12h20v48M22 36h8m-8 8h8m20-24h8m-8 10h8m-8 10h8m-8 10h8"/></svg>
+{%- when "layers" -%}
+<svg viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="m40 10 30 17-30 17L10 27 40 10Zm-30 32 30 17 30-17M10 57l30 17 30-17"/></svg>
+{%- endcase -%}

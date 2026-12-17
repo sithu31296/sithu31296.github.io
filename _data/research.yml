@@ -1,0 +1,17 @@
+# ---------------------------------------------------------------------------
+# Research interests (shown as cards, three per row).
+#
+#   icon: one of  cube | buildings | layers | none
+# ---------------------------------------------------------------------------
+
+- title: 3D Vision
+  icon: cube
+  text: Recovering geometry, camera pose, and structure from images.
+
+- title: Scene Reconstruction & Understanding
+  icon: buildings
+  text: Reconstructing scenes and understanding objects, people, and their spatial relationships.
+
+- title: Digital Twins
+  icon: layers
+  text: Exploring visual representations that connect physical environments with their digital counterparts.
